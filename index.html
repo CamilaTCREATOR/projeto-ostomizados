@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo de Estomizados de Rio Grande</title>
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container d-flex justify-content-between align-items-center">
+            
+            <a href="#" class="navbar-logo">
+                Grupo Estomizados RG
+            </a>
+            
+            <button class="navbar-toggle" id="navbarToggle">
+                <span class="material-icons">menu</span>
+            </button>
+            
+            <nav class="navbar-links" id="navbarLinks">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li class="dropdown">
+                        <a href="#acoes" id="dropdownToggle">Ações <span class="material-icons">arrow_drop_down</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#orientacao">Orientação</a></li>
+                            <li><a href="#eventos">Eventos</a></li>
+                            <li><a href="#apoio">Apoio</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <img src="/images/ostomizados.PNG" alt="Ilustração de um grupo de pessoas estomizadas, incluindo adultos, crianças e um cadeirante, com o texto 'Estomizados: Nós existimos, estamos aqui!'" class="hero-image" 
+                 onerror="this.onerror=null; this.src='https://placehold.co/1000x400/2b5757/fdf5e6?text=Grupo+Estomizados+RG';">
+            <p class="hero-subtitle">Seja bem-vindo ao nosso espaço de acolhimento.</p>
+        </div>
+    </section>
+
+    <div class="container">
+    
+        <div class="row">
+
+            <main class="col-12 col-md-8" id="sobre">
+                <h1>Sobre o Grupo</h1>
+    
+                <p>O Grupo de Estomizados de Rio Grande é uma associação sem fins lucrativos dedicada a apoiar, orientar e lutar pelos direitos das pessoas que passaram por uma estomia (seja colostomia, ileostomia ou urostomia).</p>
+                
+                <p>Nossa missão é fornecer um ambiente seguro e acolhedor, promovendo a troca de experiências, o acesso à informação de qualidade e a reintegração social. Acreditamos que, juntos, podemos superar desafios e celebrar a vida com dignidade e respeito.</p>
+                
+                <a href="#contato" class="btn btn-primary">Fale Conosco</a>
+            
+                <hr style="margin-top: var(--space-lg); margin-bottom: var(--space-lg);"> 
+                
+                <!-- ======================================= -->
+                <!-- SEÇÃO DE AÇÕES (ANTIGOS CARDS)          -->
+                <!-- ======================================= -->
+                <h2 id="acoes">Nossas Ações</h2>
+                
+                <div class="row">
+                    
+                    <div class="col-12 col-md-6 col-lg-4" id="orientacao">
+                        <div class="card">
+                            <div class="card-icon">
+                                <span class="material-icons">school</span>
+                            </div>
+                            <div class="card-content">
+                                <h4>Orientação e Suporte</h4>
+                                <p>Oferecemos orientação especializada para novos pacientes e seus familiares, abordando cuidados, nutrição e aspectos psicológicos.</p>
+                                <button class="btn btn-secondary" id="openModalBtn">Saber Mais</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 col-md-6 col-lg-4" id="eventos">
+                        <div class="card">
+                            <div class="card-icon">
+                                <span class="material-icons">event</span>
+                            </div>
+                            <div class="card-content">
+                                <h4>Eventos e Encontros</h4>
+                                <p>Participe de nossos encontros mensais, workshops e palestras para trocar experiências e aprender com profissionais.</p>
+                                <button class="btn btn-secondary">Ver Agenda</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 col-md-6 col-lg-4" id="apoio">
+                        <div class="card">
+                            <div class="card-icon">
+                                <span class="material-icons">support_agent</span>
+                            </div>
+                            <div class="card-content">
+                                <h4>Apoio e Representação</h4>
+                                <p>Nossa rede de apoio está sempre pronta para ajudar. Também atuamos na luta por políticas públicas e direitos.</p>
+                                <button class="btn btn-secondary">Contate</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div> 
+                
+            </main>
+
+            <aside class="col-12 col-md-4" id="contato">
+                <h2>Entre em Contato</h2>
+                <p style="font-size: var(--font-size-sm); line-height: 1.6; margin-top: -1rem; margin-bottom: 1rem;">Tem dúvidas ou precisa de apoio? Envie-nos uma mensagem. Retornaremos o mais breve possível.</p>
+                
+                <form action="#" class="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary" style="width: 100%;" id="showToastBtn">Enviar Mensagem</button>
+                    </div>
+                </form>
+                
+            </aside>
+
+        </div> 
+
+    </div> 
+
+    
+    <div class="modal-backdrop" id="myModal">
+        <div class="modal-dialog">
+            
+            <div class="modal-header">
+                <h3>Orientação e Suporte</h3>
+                <button class="modal-close" id="closeModalBtn">
+                    <span class="material-icons">close</span>
+                </button>
+            </div>
+            
+            <div class="modal-body">
+                <p>Sabemos que a jornada da estomização pode ser desafiadora. Por isso, oferecemos um programa de apadrinhamento onde pacientes mais experientes auxiliam os recém-chegados.</p>
+                <p>Além disso, contamos com uma rede de profissionais parceiros, incluindo enfermeiros estomaterapeutas, psicólogos e nutricionistas, prontos para oferecer o melhor suporte.</p>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="closeModalBtnFooter">Fechar</button>
+                <button class="btn btn-primary">Quero Participar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer">
+    </div>
+
+    <script>
+        
+        const toggleButton = document.getElementById('navbarToggle');
+        const navLinks = document.getElementById('navbarLinks');
+
+        toggleButton.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        const dropdownToggle = document.getElementById('dropdownToggle');
+        const dropdown = dropdownToggle.parentElement; 
+
+        dropdownToggle.addEventListener('click', function(e) {
+            
+            
+            if (window.innerWidth >= 768) {
+                return;
+            }
+            e.preventDefault(); 
+            dropdown.classList.toggle('active');
+        });
+
+        window.addEventListener('click', function(e) {
+            if (!dropdown.contains(e.target)) {
+                dropdown.classList.remove('active');
+            }
+        });
+           
+        const modal = document.getElementById('myModal');
+        const openBtn = document.getElementById('openModalBtn');
+        const closeBtn = document.getElementById('closeModalBtn');
+        const closeBtnFooter = document.getElementById('closeModalBtnFooter');
+
+        function openModal() {
+            modal.classList.add('active');
+        }
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        openBtn.addEventListener('click', openModal);
+        closeBtn.addEventListener('click', closeModal);
+        closeBtnFooter.addEventListener('click', closeModal);
+        
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    
+        const showToastBtn = document.getElementById('showToastBtn');
+        const toastContainer = document.getElementById('toastContainer');
+        
+        function showToast(message, type = 'success') {
+            const toast = document.createElement('div');
+            toast.classList.add('toast');
+            
+            let iconName = 'check_circle';
+            let toastTypeClass = 'toast-success';
+
+            if (type === 'danger') {
+                iconName = 'error';
+                toastTypeClass = 'toast-danger';
+            }
+            
+            toast.classList.add(toastTypeClass);
+
+            toast.innerHTML = `
+                <span class="material-icons">${iconName}</span>
+                <span>${message}</span>
+            `;
+            
+            toastContainer.appendChild(toast);
+
+            
+            
+            setTimeout(() => {
+                toast.classList.add('show');
+            }, 10); 
+
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000); 
+
+            
+            setTimeout(() => {
+                toast.remove();
+            }, 3500); 
+        }
+
+        
+        
+        const contactForm = document.querySelector('.contact-form');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();  
+            showToast('Mensagem enviada com sucesso!');   
+            contactForm.reset();
+        });
+
+    </script>
+
+    
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 Grupo de Estomizados de Rio Grande. Desenvolvido por Camila de Lima.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
